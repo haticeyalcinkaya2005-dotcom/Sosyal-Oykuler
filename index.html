@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sosyal Öyküler Kütüphanesi | TÜBİTAK 2209-A Afet Güvenliği</title>
-  <meta name="description" content="Otizm spektrum bozukluğu olan bireylere yönelik dijital sosyal öykü kütüphanesi: Yangın, Deprem, Heyelan ve Çığ afet güvenliği öyküleri.">
+  <meta name="description" content="Otizm spektrum bozukluğu olan bireylere yönelik dijital sosyal öykü kütüphanesi: Yangın, Deprem ve Sel afet güvenliği öyküleri.">
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
@@ -55,7 +55,7 @@
         </button>
       </div>
 
-      <!-- Navigasyon Linkleri (Ekran görüntündeki sırayla) -->
+      <!-- Navigasyon Linkleri -->
       <nav class="p-4 space-y-1.5">
         <a href="#anasayfa" class="nav-link flex items-center space-x-3 px-4 py-3 rounded-2xl text-sm font-semibold text-pink-600 bg-pink-50 transition">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -135,15 +135,15 @@
 
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
         
-        <!-- YANGIN (Hazır) -->
+        <!-- 1. YANGINI TANIRIM (Yayında) -->
         <a href="yangin.html" class="group bg-white rounded-3xl p-6 border border-orange-100 hover:border-orange-300 soft-card transition flex flex-col justify-between">
           <div>
             <div class="w-12 h-12 rounded-2xl bg-orange-50 text-orange-500 flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition">
               🔥
             </div>
-            <div class="flex items-center justify-between mb-2">
-              <h3 class="text-xl font-extrabold text-slate-900">Yangın</h3>
-              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700">Yayında</span>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="text-lg font-extrabold text-slate-900">1. Yangını Tanırım</h3>
+              <span class="shrink-0 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700">Yayında</span>
             </div>
             <p class="text-sm text-slate-600 leading-relaxed">
               Yangının göstergelerini (alev, duman, yanık kokusu, alarm) tanıma ve 5N1K değerlendirme soruları.
@@ -154,59 +154,78 @@
           </div>
         </a>
 
-        <!-- DEPREM -->
-        <a href="deprem/index.html" class="group bg-white rounded-3xl p-6 border border-pink-100 hover:border-pink-300 soft-card transition flex flex-col justify-between">
+        <!-- 2. DEPREMİ TANIRIM (Yayında) -->
+        <a href="depremitanirim.html" class="group bg-white rounded-3xl p-6 border border-amber-100 hover:border-amber-300 soft-card transition flex flex-col justify-between">
           <div>
             <div class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition">
               🏚️
             </div>
-            <div class="flex items-center justify-between mb-2">
-              <h3 class="text-xl font-extrabold text-slate-900">Deprem</h3>
-              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-pink-50 text-pink-600">Yakında</span>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="text-lg font-extrabold text-slate-900">2. Depremi Tanırım</h3>
+              <span class="shrink-0 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700">Yayında</span>
             </div>
             <p class="text-sm text-slate-600 leading-relaxed">
-              Deprem anında çök-kapan-tutun ve güvenli tahliye adımlarını anlatan dijital sosyal öykü.
+              Evde, okulda ve parkta depremin belirtilerini fark etme ve 3N1K değerlendirme soruları.
             </p>
           </div>
-          <div class="mt-6 inline-flex items-center text-sm font-bold text-pink-500 group-hover:translate-x-1 transition">
+          <div class="mt-6 inline-flex items-center text-sm font-bold text-amber-600 group-hover:translate-x-1 transition">
             Öyküyü Aç →
           </div>
         </a>
 
-        <!-- HEYELAN -->
-        <a href="heyelan/index.html" class="group bg-white rounded-3xl p-6 border border-pink-100 hover:border-pink-300 soft-card transition flex flex-col justify-between">
+        <!-- 3. YANGIN ALARMI DUYDUĞUMDA GÜVENLİ DAVRANIŞLAR SERGİLERİM (Yayında) -->
+        <a href="yanginalarminiduydugumdaguvenlidavranislarsergilerim.html" class="group bg-white rounded-3xl p-6 border border-rose-100 hover:border-rose-300 soft-card transition flex flex-col justify-between">
           <div>
-            <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition">
-              ⛰️
+            <div class="w-12 h-12 rounded-2xl bg-rose-50 text-rose-500 flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition">
+              🚨
             </div>
-            <div class="flex items-center justify-between mb-2">
-              <h3 class="text-xl font-extrabold text-slate-900">Heyelan</h3>
-              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-pink-50 text-pink-600">Yakında</span>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="text-lg font-extrabold text-slate-900">3. Yangın Alarmı Duyduğumda</h3>
+              <span class="shrink-0 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700">Yayında</span>
             </div>
             <p class="text-sm text-slate-600 leading-relaxed">
-              Heyelan belirtilerini fark etme ve güvenli alana uzaklaşma adımlarını anlatan dijital sosyal öykü.
+              Yangın alarmı duyduğunda güvenli davranışlar sergileme, kapı kontrolü ve toplanma alanına gitme.
             </p>
           </div>
-          <div class="mt-6 inline-flex items-center text-sm font-bold text-pink-500 group-hover:translate-x-1 transition">
+          <div class="mt-6 inline-flex items-center text-sm font-bold text-rose-600 group-hover:translate-x-1 transition">
             Öyküyü Aç →
           </div>
         </a>
 
-        <!-- ÇIĞ -->
-        <a href="cig/index.html" class="group bg-white rounded-3xl p-6 border border-pink-100 hover:border-pink-300 soft-card transition flex flex-col justify-between">
+        <!-- 4. YANGINDAN GÜVENLİ TEPKİLERDE BULUNARAK KURTULUYORUM (Yayında) -->
+        <a href="yangindanguvenlitepkilerdebulunarakkurtuluyorum.html" class="group bg-white rounded-3xl p-6 border border-orange-100 hover:border-orange-300 soft-card transition flex flex-col justify-between">
           <div>
-            <div class="w-12 h-12 rounded-2xl bg-sky-50 text-sky-600 flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition">
-              ❄️
+            <div class="w-12 h-12 rounded-2xl bg-orange-50 text-orange-600 flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition">
+              🚪
             </div>
-            <div class="flex items-center justify-between mb-2">
-              <h3 class="text-xl font-extrabold text-slate-900">Çığ</h3>
-              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-pink-50 text-pink-600">Yakında</span>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="text-lg font-extrabold text-slate-900">4. Yangından Kurtuluyorum</h3>
+              <span class="shrink-0 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700">Yayında</span>
             </div>
             <p class="text-sm text-slate-600 leading-relaxed">
-              Karlı ve eğimli bölgelerde çığ tehlikesini tanıma ve korunma adımlarını anlatan dijital sosyal öykü.
+              Yangından güvenli tepkilerde bulunarak kurtulma, iş birliği yapma ve 3N1K değerlendirme soruları.
             </p>
           </div>
-          <div class="mt-6 inline-flex items-center text-sm font-bold text-pink-500 group-hover:translate-x-1 transition">
+          <div class="mt-6 inline-flex items-center text-sm font-bold text-orange-600 group-hover:translate-x-1 transition">
+            Öyküyü Aç →
+          </div>
+        </a>
+
+        <!-- 5. SELİ TANIYORUM (Yayında - GitHub'daki birebir dosya adı: seltanıyorum.html) -->
+        <a href="seltanıyorum.html" class="group bg-white rounded-3xl p-6 border border-cyan-100 hover:border-cyan-300 soft-card transition flex flex-col justify-between sm:col-span-2">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-cyan-50 text-cyan-600 flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition">
+              🌊
+            </div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h3 class="text-lg font-extrabold text-slate-900">5. Seli Tanıyorum</h3>
+              <span class="shrink-0 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700">Yayında</span>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Şiddetli yağmur sonrası yolların suyla kaplanması ve biriken suların hızla akması gibi selin göstergelerini tanıma.
+            </p>
+          </div>
+          <div class="mt-6 inline-flex items-center text-sm font-bold text-cyan-600 group-hover:translate-x-1 transition">
             Öyküyü Aç →
           </div>
         </a>
